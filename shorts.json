@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-27",
+  "updated_at": "2026-11-29",
   "days": [
     {
       "date": "2026-09-18",
@@ -1939,6 +1939,23 @@
           "title": "Turn Your Eyes Upon Jesus | O Soul Are You Weary And Troubled | Acapella Christian Hymn",
           "channel": "Light Unveiled",
           "url": "https://www.youtube.com/shorts/jmmc3xym6Lk"
+        }
+      ]
+    },
+    {
+      "date": "2026-11-29",
+      "items": [
+        {
+          "id": "H4Sj34ddEzM",
+          "title": "A cappella - por que a igreja antiga cantava sem instrumentos",
+          "channel": "Comunidade da Harpa Cristã",
+          "url": "https://www.youtube.com/shorts/H4Sj34ddEzM"
+        },
+        {
+          "id": "CJ1Acf1UGhE",
+          "title": "Consagrado ao Senhor - 432 | Harpa cristã (à capela) ",
+          "channel": "Vanessa Ferreira",
+          "url": "https://www.youtube.com/shorts/CJ1Acf1UGhE"
         }
       ]
     }
