@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-13",
+  "updated_at": "2026-12-14",
   "days": [
     {
       "date": "2026-09-18",
@@ -2068,6 +2068,23 @@
           "title": "CASTELO FORTE/CANTOR CRISTÃO",
           "channel": "GRAÇA EM DESTAQUE OFICIAL ",
           "url": "https://www.youtube.com/shorts/uNPRIOezm7I"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-14",
+      "items": [
+        {
+          "id": "ghmOJnWHxmc",
+          "title": "Na terra como no céu - GET Worship (cover) #shorts #videocurto #covergospel #louvor #acapella",
+          "channel": "Bruno Henrique Oliveira Brasil ",
+          "url": "https://www.youtube.com/shorts/ghmOJnWHxmc"
+        },
+        {
+          "id": "2GwXwj00elU",
+          "title": "Gratidão (A Cappella) #shorts #musicagospel #acapella",
+          "channel": "Louvores A Cappella",
+          "url": "https://www.youtube.com/shorts/2GwXwj00elU"
         }
       ]
     }
